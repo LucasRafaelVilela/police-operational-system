@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'Sistema Policial - Detecção de Falhas',
+  description: 'Sistema profissional para detecção, análise e visualização de falhas operacionais',
   generator: 'v0.app',
   icons: {
     icon: [
